@@ -10,22 +10,42 @@
 
 **Team Lead and Software Engineer** in Ho Chi Minh City, Vietnam. Seven years of building mobile and web apps, now leading a team of 10 developers at FPT Software, and growing toward Engineering Manager. I hold a Master of Science in Physics and Informatics.
 
-🌐 **[bachbntdev.web.app](https://bachbntdev.web.app)**: My portfolio and CV, in five skins and two languages
+🌐 **[bachbntdev.web.app](https://bachbntdev.web.app)**: My portfolio and CV, in six skins and two languages
 💼 [LinkedIn](https://www.linkedin.com/in/bachbnt/)
 
 ## What I work with
 
-**Mobile** · Kotlin, Jetpack Compose, KMM, Swift, SwiftUI, Flutter, React Native<br>
+**Mobile** · Kotlin, Jetpack Compose, KMM, Swift, SwiftUI, Flutter, Dart, React Native, WearOS, watchOS<br>
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" alt="Android" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=swift,apple" alt="iOS" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=flutter,react" alt="Cross-platform" />
 
-**Web** · TypeScript, ReactJS, NextJS, VueJS, Nuxt, Angular, NodeJS, NestJS, Tailwind CSS<br>
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nuxt,angular,nodejs,nestjs,tailwind" alt="Web stack" />
+**Web** · TypeScript, ReactJS, NextJS, VueJS, Nuxt, Angular, NodeJS, ExpressJS, NestJS, Tailwind CSS, shadcn/ui, TanStack Query, Zod<br>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nuxt,angular,nodejs,express,nestjs,tailwind" alt="Web stack" />
 
-**AI** · Claude Code, Codex, MCP servers and agents, Python<br>
+**AI** · Claude Code, Codex, MCP servers and agents, Generative AI, Python<br>
 <img src="assets/icons/claude.svg" width="48" height="48" alt="Claude Code" /> <img src="assets/icons/codex.svg" width="48" height="48" alt="Codex" /> <img src="assets/icons/mcp.svg" width="48" height="48" alt="MCP" /> <img src="https://skillicons.dev/icons?i=py" alt="Python" />
 
-**Tools** · Firebase, Git, Jira, Grafana<br>
-<img src="https://skillicons.dev/icons?i=firebase,git" alt="Firebase, Git" /> <img src="assets/icons/jira.svg" width="48" height="48" alt="Jira" /> <img src="https://skillicons.dev/icons?i=grafana" alt="Grafana" />
+**Tools** · Firebase, Git, Jira, Confluence, Grafana, Cloudflare, Sentry<br>
+<img src="https://skillicons.dev/icons?i=firebase,git" alt="Firebase, Git" /> <img src="assets/icons/jira.svg" width="48" height="48" alt="Jira" /> <img src="https://skillicons.dev/icons?i=grafana,cloudflare,sentry" alt="Grafana, Cloudflare, Sentry" />
+
+## Experience
+
+| Where | Role | When |
+| --- | --- | --- |
+| **FPT Software** | Team Lead: leading a team of 10 developers | 2026 to now |
+| **MoMo (M_Service)** | Senior Mobile App Developer | 2022 to 2026 |
+| **American Code Lab** | Part-Time Technical Instructor | 2023 |
+| **Devblock Vietnam** | Junior Mobile Developer | 2020 to 2022 |
+
+Education: M.Sc. (2020 to 2023) and B.Sc. (2016 to 2020) in Physics and Informatics, University of Science, Vietnam National University Ho Chi Minh City.
+
+## Certificates
+
+| Certificate | Issuer | Earned |
+| --- | --- | --- |
+| **Claude Certified Developer, Professional** ([credential](https://www.credly.com/go/ON6VpJIp)) | Anthropic | Nov 2026 |
+| **Claude Certified Architect, Professional** | Anthropic | Oct 2026 |
+| **Google Project Management Professional Certificate** | Google / Coursera | May 2026 |
+| **Google AI Professional Certificate** | Google / Coursera | Apr 2026 |
 
 ## Things I've built
 
@@ -33,19 +53,18 @@
 <a href="https://github.com/bachbnt/dev-pad"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=bachbnt&repo=dev-pad&theme=transparent&title_color=2F81F7&text_color=8b949e&icon_color=2F81F7&border_color=30363d" alt="dev-pad" /></a>
 <a href="https://github.com/bachbnt/dev-cmd"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=bachbnt&repo=dev-cmd&theme=transparent&title_color=2F81F7&text_color=8b949e&icon_color=2F81F7&border_color=30363d" alt="dev-cmd" /></a>
 <a href="https://github.com/bachbnt/finhub-mcp"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=bachbnt&repo=finhub-mcp&theme=transparent&title_color=2F81F7&text_color=8b949e&icon_color=2F81F7&border_color=30363d" alt="finhub-mcp" /></a>
-<a href="https://github.com/bachbnt/bokedex"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=bachbnt&repo=bokedex&theme=transparent&title_color=2F81F7&text_color=8b949e&icon_color=2F81F7&border_color=30363d" alt="bokedex" /></a>
-<a href="https://github.com/bachbnt/physboard"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=bachbnt&repo=physboard&theme=transparent&title_color=2F81F7&text_color=8b949e&icon_color=2F81F7&border_color=30363d" alt="physboard" /></a>
 
 | Project | What it is |
 | --- | --- |
-| [**bach-cv**](https://github.com/bachbnt/bach-cv) | My portfolio and CV: Next.js, five skins, an AI chat assistant and a CV that downloads as a PDF |
-| [**dev-pad**](https://github.com/bachbnt/dev-pad) | A native macOS menu bar app with a developer's everyday tools: formatters, JWT, regex, hashes, diff, QR |
+| [**BoardgamesHNT**](https://boardgames-hnt.web.app) | A Vietnamese-first site to play board and card games online with friends, no account needed: 49 games including Tiến Lên, xiangqi, chess and Werewolf, with bots, rooms, tournaments and replays. Next.js on Cloudflare Workers, with every game's rules written once in TypeScript and checked by simulation tests |
+| [**bach-cv**](https://github.com/bachbnt/bach-cv) | My portfolio and CV: Next.js, six skins, an AI chat assistant and a CV that downloads as a PDF |
 | [**dev-cmd**](https://github.com/bachbnt/dev-cmd) | A command-line tool that scaffolds and runs JavaScript, mobile and Python projects, with an MCP server |
+| [**dev-pad**](https://github.com/bachbnt/dev-pad) | A native macOS menu bar app with a developer's everyday tools: formatters, JWT, regex, hashes, diff, QR |
 | [**finhub-mcp**](https://github.com/bachbnt/finhub-mcp) | An MCP server that gives AI agents market data: Vietnamese stocks, crypto, gold and forex |
-| [**bokedex**](https://github.com/bachbnt/bokedex) | A fast, animated Pokédex with a type chart, a team builder and quizzes ([live](https://bokedex.web.app)) |
-| [**physboard**](https://github.com/bachbnt/physboard) | Interactive physics simulations for high-school students on a chalkboard, in Vietnamese and English: Angular, a tested RK4 physics core ([live](https://physboard.web.app)) |
+| [**JP Marugoto**](https://jp-marugoto.web.app) | A web app for learning Japanese with the Marugoto A1 textbook: spaced-repetition review, flashcards, quizzes, listening and handwriting, with progress that syncs across devices. Angular and Firebase, installable offline |
+| [**Stock Prediction**](http://ir.vnulib.edu.vn/handle/VNUHCM/31347) | My master's thesis: predicting next-day returns of eight Vietnamese HOSE stocks with LSTM, BiLSTM, CNN-LSTM and other deep models, tested with walk-forward validation |
 
-Most of my work for clients and employers is private, so this list is only the part I can show.
+Most of my work for clients and employers is private, and so are some of my own repositories, so the cards show the public ones and the rest link to the live site.
 
 ## GitHub stats
 
